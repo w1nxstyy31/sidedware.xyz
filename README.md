@@ -7,4 +7,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/w1nxstyy31/sidedware.
 ```
 > [!NOTE]
 > List of features for this cheat:
-> Bunnyhop, AutoStrafe, Crouch, Fireman, NoSlow, JumpPower, Flight, Noclip, PixelSurf, LongJump, JumpBug, EdgeBug, AirStuck, ZombieMode.
+ Bunnyhop, AutoStrafe, Crouch, Fireman, NoSlow, JumpPower, Flight, Noclip, PixelSurf, LongJump, JumpBug, EdgeBug, AirStuck, ZombieMode.
