@@ -5,6 +5,18 @@ a fresh movement solution for roblox players
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/w1nxstyy31/sidedware.xyz/refs/heads/main/script.lua"))()
 ```
-> [!NOTE]
-> List of features for this cheat:
- Bunnyhop, AutoStrafe, Crouch, Fireman, NoSlow, JumpPower, Flight, Noclip, PixelSurf, LongJump, JumpBug, EdgeBug, AirStuck, ZombieMode.
+**List of features for this cheat:**
+• Bunnyhop 
+• AutoStrafe
+• Crouch
+• Fireman
+• NoSlow
+• JumpPower
+• Flight
+• Noclip
+• PixelSurf
+• LongJump
+• JumpBug
+• EdgeBug
+• AirStuck
+• ZombieMode.
