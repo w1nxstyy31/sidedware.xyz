@@ -33,6 +33,7 @@ RUS: тут есть баги, я о некоторых знаю, но не мо
 
 ENG: I’d also like to ask you to subscribe to the Telegram channel. You’ll find news, changelogs, and more there.
 
+**https://t.me/swo_xyz**
 
 RUS: также попрошу вас подписаться на тгк. там будут новости, changelogи и тд.
 
