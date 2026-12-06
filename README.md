@@ -7,7 +7,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/w1nxstyy31/sidedware.
 ```
 > [!NOTE]
 > Список функций данного чита:
-> Bunnyhop
-> AutoStrafe
-> Crouch
-> Fireman
+> Bunnyhop, AutoStrafe, Crouch, Fireman,
